@@ -426,3 +426,17 @@ a.contact-value:hover, .cv-links a:hover { text-decoration: underline; }
   .feature-media img, .demo { transition: none; }
 }
 .education em { font-style: normal; font-size: .85rem; color: var(--muted); margin-top: 2px; }
+
+/* Skogvy: full-width featured application */
+.feature + .feature { margin-top: 24px; }
+.feature-hero { grid-template-columns: 1fr; }
+.feature-hero .feature-media img { min-height: 0; height: auto; aspect-ratio: 1600 / 797; object-position: center; }
+.feature-hero .feature-body { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 16px 40px; padding: 32px 36px; }
+.feature-head { display: flex; flex-direction: column; gap: 12px; }
+.feature-head > p:not(.feature-kicker) { color: var(--muted); }
+.feature-hero h3 { font-size: 2rem; }
+.feature-side { display: flex; flex-direction: column; gap: 18px; justify-content: flex-end; }
+.feature-side .text-link { margin-top: 0; }
+@media (max-width: 960px) {
+  .feature-hero .feature-body { grid-template-columns: 1fr; padding: 24px; }
+}
